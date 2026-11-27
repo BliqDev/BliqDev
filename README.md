@@ -1,11 +1,19 @@
-# Bliq
+# `>_` Bliq
 
-Full-stack developer. I like understanding how systems work and finding ways to make them run better.
+**Full-stack developer** working on system tools, automation and Linux.
 
-### Current project
+I write tools for my own PC. Lately, I’ve been working on a question: how responsive can an everyday Linux desktop feel on 8 GB of RAM?
 
-**Vanta OS** — A Debian-based desktop for older PCs. My goal is simple: a responsive system with a small set of defaults and control over what runs in the background.
+### Currently building · Vanta OS
 
-### Toolkit
+A Debian-based desktop with Xfce, a small set of default packages and a dark violet theme.
 
-C# · .NET · SQL · PowerShell · Git
+My first milestone is a live ISO that boots to a usable desktop. After that, I want to measure startup time, memory use and responsiveness on my Pentium G4560.
+
+### Tech stack
+
+![C#](https://img.shields.io/badge/C%23-D4FF3F?style=flat-square)
+![.NET](https://img.shields.io/badge/.NET-D4FF3F?style=flat-square)
+![SQL](https://img.shields.io/badge/SQL-D4FF3F?style=flat-square)
+![PowerShell](https://img.shields.io/badge/PowerShell-D4FF3F?style=flat-square)
+![Git](https://img.shields.io/badge/Git-D4FF3F?style=flat-square)
